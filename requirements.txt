@@ -1,0 +1,15 @@
+streamlit
+pandas
+openpyxl
+fuzzywuzzy
+python-Levenshtein
+google-generativeai
+openai
+plotly
+kaleido
+apscheduler
+requests
+jinja2
+python-dotenv
+cryptography
+streamlit-elements

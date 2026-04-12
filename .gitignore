@@ -1,0 +1,43 @@
+# Database
+gnani_data.db
+gnani_data.db-journal
+gnani_data.db-wal
+gnani_data.db-shm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Deployment notes (local only)
+DEPLOY.md
+
+# Launch scripts (local only)
+Launch_Gnani_AI.command

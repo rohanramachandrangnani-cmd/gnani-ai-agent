@@ -1,0 +1,132 @@
+/* 
+Cyberpunk Neon Glassmorphic Theme
+All values are mapped to CSS variables for dynamic frontend updating.
+*/
+:root {
+  --neon-primary: #00f3ff;
+  --neon-secondary: #ff00ea;
+  --bg-color: #0d0d12;
+  --card-bg: rgba(20, 20, 30, 0.6);
+  --card-border: rgba(0, 243, 255, 0.4);
+  --text-main: #e0e0e0;
+  --text-muted: #888899;
+  --blur-radius: 12px;
+}
+
+/* Base Body */
+.stApp {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(0, 243, 255, 0.05), transparent 25%),
+        radial-gradient(circle at 85% 30%, rgba(255, 0, 234, 0.05), transparent 25%);
+}
+
+/* Glassmorphic Widget Containers */
+.glass-container {
+    background: var(--card-bg);
+    backdrop-filter: blur(var(--blur-radius));
+    -webkit-backdrop-filter: blur(var(--blur-radius));
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5), inset 0 0 10px rgba(0, 243, 255, 0.05);
+    color: var(--text-main);
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.glass-container:hover {
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.6), inset 0 0 15px rgba(0, 243, 255, 0.15);
+    border-color: var(--neon-primary);
+    transform: translateY(-2px);
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-main) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px;
+}
+
+/* Metrics and Values */
+[data-testid="stMetricValue"] {
+    color: var(--neon-primary) !important;
+    font-weight: 800 !important;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.4);
+}
+
+[data-testid="stMetricDelta"] svg {
+    fill: var(--neon-secondary) !important;
+}
+[data-testid="stMetricDelta"] {
+    color: var(--neon-secondary) !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: transparent !important;
+    border: 1px solid var(--neon-primary) !important;
+    color: var(--neon-primary) !important;
+    border-radius: 8px !important;
+    padding: 0.5rem 1rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 0 5px rgba(0, 243, 255, 0.2);
+}
+
+.stButton > button:hover {
+    background: var(--neon-primary) !important;
+    color: #000 !important;
+    box-shadow: 0 0 15px var(--neon-primary);
+    transform: translateY(-1px);
+}
+
+/* Secondary Button style for AI actions */
+.stButton > button[kind="primary"] {
+    border-color: var(--neon-secondary) !important;
+    color: var(--neon-secondary) !important;
+    box-shadow: 0 0 5px rgba(255, 0, 234, 0.2);
+}
+.stButton > button[kind="primary"]:hover {
+    background: var(--neon-secondary) !important;
+    box-shadow: 0 0 15px var(--neon-secondary);
+}
+
+/* Inputs & Textareas */
+.stTextInput > div > div > input,
+.stTextArea > div > div > textarea,
+.stSelectbox > div > div > div {
+    background-color: rgba(0,0,0,0.3) !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    color: var(--text-main) !important;
+    border-radius: 6px !important;
+    transition: all 0.3s ease;
+}
+
+.stTextInput > div > div > input:focus,
+.stTextArea > div > div > textarea:focus,
+.stSelectbox > div > div > div:focus {
+    border-color: var(--neon-primary) !important;
+    box-shadow: 0 0 8px rgba(0, 243, 255, 0.3) !important;
+}
+
+/* Dataframes */
+[data-testid="stDataFrame"] {
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: rgba(13, 13, 18, 0.95);
+    border-right: 1px solid rgba(0, 243, 255, 0.2);
+    box-shadow: 5px 0 15px rgba(0, 243, 255, 0.05);
+}
+
+/* Hide default streamlit menu */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
